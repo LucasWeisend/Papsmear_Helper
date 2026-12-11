@@ -39,3 +39,9 @@ A command-line version also exists: `python pipeline.py --nucleus-ckpt models/un
 
 ## Model files
 The two `.pth` files are large (roughly 100 MB or more each). GitHub rejects files over 100 MB, so use Git LFS (`git lfs track "*.pth"`) or attach them to a GitHub Release and tell users to download them into `models/`.
+
+## Data credit
+
+The models were trained on the **CRIC Cervix Collection**, released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The trained model files in `models/` are derived from that dataset. If you use this project or the dataset, please cite:
+
+> Rezende, M. T., Silva, R., Bernardo, F. d. O., Tobias, A. H. G., Oliveira, P. H. C., Machado, T. M., Costa, C. S., Medeiros, F. N. S., Ushizima, D. M., Carneiro, C. M., & Bianchi, A. G. C. (2021). CRIC searchable image database as a public platform for conventional pap smear cytology data. *Scientific Data*, 8(1), 151. [https://doi.org/10.1038/s41597-021-00933-8](https://doi.org/10.1038/s41597-021-00933-8)
